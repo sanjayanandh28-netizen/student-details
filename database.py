@@ -1788,6 +1788,9 @@ def save_predictions(predictions_list: list):
   conn.close()
 
 
+save_predictions_batch = save_predictions
+
+
 def log_ai_message(username: str, role: str, message: str):
   conn = get_connection()
   cur = conn.cursor()
