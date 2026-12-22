@@ -1803,6 +1803,7 @@ def log_ai_message(username: str, role: str, message: str):
 
 
 def clear_ai_history(username: str):
+  upsert_student = add_or_update_student 
   conn = get_connection()
   cur = conn.cursor()
   cur.execute("DELETE FROM ai_logs WHERE username = ?", (username,))
